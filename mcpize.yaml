@@ -1,0 +1,33 @@
+version: 1
+name: stainora-patterns
+runtime: python
+entry: src/server.py
+build:
+  install: pip install -r requirements.txt
+startCommand:
+  type: http
+  command: python3 src/server.py
+pricing:
+  protocol: x402
+  network: base
+  recipient: "0x73cf2b2eb72a243602e9dcda9efec6473e5c1741"
+  asset: usdc
+  tools:
+    - name: search_patterns
+      price: "0.01"
+      description: Search 54 free stained glass patterns by keyword, category, difficulty or piece count
+    - name: get_pattern_details
+      price: "0.02"
+      description: Full details for one pattern - size, piece count, download page
+    - name: plan_print_tiles
+      price: "0.02"
+      description: How many A4/Letter/A3 sheets an actual-size pattern print needs
+    - name: convert_measurements
+      price: "0.01"
+      description: Convert pattern size between mm, cm and inches, with optional scaling
+    - name: estimate_materials
+      price: "0.02"
+      description: Glass area and copper foil estimate from panel size and piece count
+    - name: suggest_palette
+      price: "0.02"
+      description: Six-colour stained glass palette by mood (meadow, coastal, rose, autumn, winter, sunset)
