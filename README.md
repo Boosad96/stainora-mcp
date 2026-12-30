@@ -38,4 +38,4 @@ curl -X POST localhost:8080/mcp -H 'Content-Type: application/json' \
    `0x73cf2b2eb72a243602e9dcda9efec6473e5c1741`, enter per-tool prices above.
 4. Confirm "Show in marketplace" and publish. No Stripe/KYC needed for x402.
 
-> Building your own MCP server? Free submission checklist from my 4 live servers: https://boosadabhi.gumroad.com/l/rpbygn — full $39 Launch Kit (also mine): https://boosadabhi.gumroad.com/l/mbfjrb
+> Building your own MCP server? Free submission checklist from my 4 live servers: https://boosadabhi.gumroad.com/l/rpbygn — full $39 Launch Kit (also mine): https://boosadabhi.gumroad.com/l/mbfjrb — Landing: https://mcp-launch-kit.pages.dev/
